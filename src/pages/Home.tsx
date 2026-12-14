@@ -16,7 +16,7 @@ interface HomeProps {
 
 const ROLES = [
   'Hardware-to-Cloud Systems Engineer',
-  'Founder @ Godem (godem.in)',
+  'freelens as Godem (godem.in)',
   'Mechatronics & Robotics Builder',
   'Rust, Tauri & Embedded Engineer',
   'IEEE-Published IoT Researcher',
